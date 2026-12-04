@@ -1,7 +1,23 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T16:28:34.646373+00:00",
+  "updated_at": "2026-12-04T21:57:02.415800+00:00",
   "entries": [
+    {
+      "date": "2026-12-04",
+      "generated_at": "2026-12-04T21:57:02.415800+00:00",
+      "status": "partial",
+      "offers_count": 45,
+      "vacancies_total": 18.0,
+      "interesting_count": 1,
+      "interesting_by_specialty": {
+        "CLA": 1
+      },
+      "changes": {
+        "added": 4,
+        "removed": 2,
+        "updated": 0
+      }
+    },
     {
       "date": "2026-12-03",
       "generated_at": "2026-12-03T16:28:34.646373+00:00",
@@ -1392,22 +1408,6 @@
         "added": 82,
         "removed": 26,
         "updated": 49
-      }
-    },
-    {
-      "date": "2026-09-03",
-      "generated_at": "2026-09-03T17:01:08.034159+00:00",
-      "status": "partial",
-      "offers_count": 107,
-      "vacancies_total": 31.0,
-      "interesting_count": 3,
-      "interesting_by_specialty": {
-        "GE": 3
-      },
-      "changes": {
-        "added": 12,
-        "removed": 14,
-        "updated": 0
       }
     }
   ]

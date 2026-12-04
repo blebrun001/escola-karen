@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T16:28:34.646373+00:00",
+  "generated_at": "2026-12-04T21:57:02.415800+00:00",
   "status": "partial",
   "last_successful_at": "2026-10-05T21:15:13.949228+00:00",
-  "actions_run_url": "https://github.com/blebrun001/escola-karen/actions/runs/47150954434",
+  "actions_run_url": "https://github.com/blebrun001/escola-karen/actions/runs/47433445745",
   "targets": [
     "CLA",
     "GE"
   ],
   "summary": {
-    "offers_count": 43,
-    "vacancies_total": 17.0,
+    "offers_count": 45,
+    "vacancies_total": 18.0,
     "active_regions": 4,
     "documents": {
-      "new": 7,
+      "new": 3,
       "updated": 2,
-      "unchanged": 12,
+      "unchanged": 18,
       "error": 0,
-      "removed": 0
+      "removed": 1
     },
     "top_specialties": [
       {
@@ -173,15 +173,15 @@
       "name": "Terres de l’Ebre",
       "page_url": "https://educacio.gencat.cat/ca/departament/serveis-territorials/terres-ebre/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/",
       "offers_count": 1,
-      "vacancies_total": 1.0,
+      "vacancies_total": null,
       "top_specialties": [
         {
-          "code": "NOM",
+          "code": "612",
           "count": 1
         }
       ],
       "specialties": {
-        "NOM": 1
+        "612": 1
       },
       "interesting_count": 0,
       "interesting_by_specialty": {},
@@ -200,26 +200,28 @@
     {
       "name": "Barcelona — Consorci d’Educació",
       "page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
-      "offers_count": 16,
-      "vacancies_total": 16.0,
+      "offers_count": 18,
+      "vacancies_total": 18.0,
       "top_specialties": [
         {
-          "code": "SCO",
-          "count": 2
+          "code": "PRI",
+          "count": 3
         },
         {
           "code": "605",
           "count": 2
         },
         {
-          "code": "PRI",
-          "count": 2
+          "code": "SMA",
+          "count": 1
         }
       ],
       "specialties": {
-        "SCO": 2,
+        "PRI": 3,
         "605": 2,
-        "PRI": 2,
+        "SMA": 1,
+        "DIBUIX amb matemàtiques i robòtica": 1,
+        "SCO": 1,
         "PQP": 1,
         "627": 1,
         "Docent de transport i manteniment de vehicles": 1,
@@ -235,57 +237,71 @@
       "interesting_by_specialty": {},
       "documents": [
         {
+          "title": "GENPRI_2627_074 — PRI – Primària (desenvolupament de la tasca docent en un centre penitenciari)",
+          "url": "https://www.edubcn.cat/rcs_gene/seleccio/GENPRI_2627_74.pdf",
+          "status": "nou",
+          "note": "",
+          "warning": ""
+        },
+        {
+          "title": "GENSEC_2627_210 — SMA COMPETIC Àmbit de les matemàtiques, de la ciència i de la tecnologia.",
+          "url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_210.pdf",
+          "status": "nou",
+          "note": "",
+          "warning": ""
+        },
+        {
+          "title": "GENSEC_2627_209 — DIBUIX amb matemàtiques i robòtica",
+          "url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_209.pdf",
+          "status": "nou",
+          "note": "",
+          "warning": ""
+        },
+        {
           "title": "GENSEC_2627_208 — SCO – Àmbit de la comunicació",
           "url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_208.pdf",
-          "status": "nou",
+          "status": "sense canvis",
           "note": "",
           "warning": ""
         },
         {
           "title": "MUNSEC_2627_022 — PQP - Mecanització i manteniment de màquines (611)",
           "url": "https://www.edubcn.cat/rcs_gene/seleccio/MUNSEC_2627_22.pdf",
-          "status": "nou",
+          "status": "sense canvis",
           "note": "",
           "warning": ""
         },
         {
           "title": "MUNSEC_2627_062 ( bis) — 605-Instal·lacions i manteniment d’instal·lacions tèrmiques i de fluids",
           "url": "https://www.edubcn.cat/rcs_gene/seleccio/MUNSEC_2627_62_bis_.pdf",
-          "status": "nou",
+          "status": "sense canvis",
           "note": "",
           "warning": ""
         },
         {
           "title": "MUNSEC_2627_062 — 605-Instal·lacions i manteniment d’instal·lacions tèrmiques i de fluids",
           "url": "https://www.edubcn.cat/rcs_gene/seleccio/MUNSEC_2627_62.pdf",
-          "status": "nou",
+          "status": "sense canvis",
           "note": "",
           "warning": ""
         },
         {
           "title": "GENSEC_2627_206 — 627 – Sistemes i aplicacions informàtiques",
           "url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_206.pdf",
-          "status": "nou",
+          "status": "sense canvis",
           "note": "",
           "warning": ""
         },
         {
           "title": "GENSEC_2627_207 — Docent de transport i manteniment de vehicles",
           "url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_207.pdf",
-          "status": "nou",
+          "status": "sense canvis",
           "note": "",
           "warning": ""
         },
         {
           "title": "GENSEC_2627_205 — 507 – Informàtica",
           "url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_205.pdf",
-          "status": "nou",
-          "note": "",
-          "warning": ""
-        },
-        {
-          "title": "MUNSEC_2627_063 — SCO – AN (Àmbit de la Comunicació)",
-          "url": "https://www.edubcn.cat/rcs_gene/seleccio/MUNSEC_2627_63.pdf",
           "status": "sense canvis",
           "note": "",
           "warning": ""
@@ -691,17 +707,56 @@
       "document_status": "sense canvis"
     },
     {
-      "identifier": "Especialitat:",
-      "specialty": "NOM",
+      "identifier": "612",
+      "specialty": "612",
       "institution": null,
       "municipality": null,
-      "vacancies": 1.0,
-      "deadline": null,
+      "vacancies": null,
+      "deadline": "7 de desembre de 2026",
       "region": "Terres de l’Ebre",
       "region_page_url": "https://educacio.gencat.cat/ca/departament/serveis-territorials/terres-ebre/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/",
       "document_title": "Oferta de vacants o substitucions",
       "document_url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/terres-ebre/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/TEB-SEC-dificil-cobertura-oferta-vacants.pdf",
       "document_status": "actualitzat"
+    },
+    {
+      "identifier": "GENPRI_2627_074",
+      "specialty": "PRI",
+      "institution": "CFA Concepció Arenal (a la seu del Centre Penitenciari de Dones de Barcelona)",
+      "municipality": "Barcelona",
+      "vacancies": 1.0,
+      "deadline": "fins el 09/12/2026 a les 12.00 h",
+      "region": "Barcelona — Consorci d’Educació",
+      "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
+      "document_title": "GENPRI_2627_074 — PRI – Primària (desenvolupament de la tasca docent en un centre penitenciari)",
+      "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GENPRI_2627_74.pdf",
+      "document_status": "nou"
+    },
+    {
+      "identifier": "GENSEC_2627_210",
+      "specialty": "SMA",
+      "institution": "CFA Palau de Mar",
+      "municipality": "Barcelona",
+      "vacancies": 1.0,
+      "deadline": "fins dimarts 08/12/2026 a les 08:00 h",
+      "region": "Barcelona — Consorci d’Educació",
+      "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
+      "document_title": "GENSEC_2627_210 — SMA COMPETIC Àmbit de les matemàtiques, de la ciència i de la tecnologia.",
+      "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_210.pdf",
+      "document_status": "nou"
+    },
+    {
+      "identifier": "GENSEC_2627_209",
+      "specialty": "DIBUIX amb matemàtiques i robòtica",
+      "institution": "Institut Pedralbes",
+      "municipality": "Barcelona",
+      "vacancies": 1.0,
+      "deadline": "fins dimecres 09/12/26 a les 07.00 h",
+      "region": "Barcelona — Consorci d’Educació",
+      "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
+      "document_title": "GENSEC_2627_209 — DIBUIX amb matemàtiques i robòtica",
+      "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_209.pdf",
+      "document_status": "nou"
     },
     {
       "identifier": "GENSEC_2627_208",
@@ -714,7 +769,7 @@
       "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
       "document_title": "GENSEC_2627_208 — SCO – Àmbit de la comunicació",
       "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_208.pdf",
-      "document_status": "nou"
+      "document_status": "sense canvis"
     },
     {
       "identifier": "MUNSEC_2627_022",
@@ -727,7 +782,7 @@
       "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
       "document_title": "MUNSEC_2627_022 — PQP - Mecanització i manteniment de màquines (611)",
       "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/MUNSEC_2627_22.pdf",
-      "document_status": "nou"
+      "document_status": "sense canvis"
     },
     {
       "identifier": "MUNSEC_2627_062 ( bis)",
@@ -740,7 +795,7 @@
       "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
       "document_title": "MUNSEC_2627_062 ( bis) — 605-Instal·lacions i manteniment d’instal·lacions tèrmiques i de fluids",
       "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/MUNSEC_2627_62_bis_.pdf",
-      "document_status": "nou"
+      "document_status": "sense canvis"
     },
     {
       "identifier": "MUNSEC_2627_062",
@@ -753,7 +808,7 @@
       "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
       "document_title": "MUNSEC_2627_062 — 605-Instal·lacions i manteniment d’instal·lacions tèrmiques i de fluids",
       "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/MUNSEC_2627_62.pdf",
-      "document_status": "nou"
+      "document_status": "sense canvis"
     },
     {
       "identifier": "GENSEC_2627_206",
@@ -766,7 +821,7 @@
       "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
       "document_title": "GENSEC_2627_206 — 627 – Sistemes i aplicacions informàtiques",
       "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_206.pdf",
-      "document_status": "nou"
+      "document_status": "sense canvis"
     },
     {
       "identifier": "GENSEC_2627_207",
@@ -779,7 +834,7 @@
       "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
       "document_title": "GENSEC_2627_207 — Docent de transport i manteniment de vehicles",
       "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_207.pdf",
-      "document_status": "nou"
+      "document_status": "sense canvis"
     },
     {
       "identifier": "GENSEC_2627_205",
@@ -792,19 +847,6 @@
       "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
       "document_title": "GENSEC_2627_205 — 507 – Informàtica",
       "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_205.pdf",
-      "document_status": "nou"
-    },
-    {
-      "identifier": "MUNSEC_2627_063",
-      "specialty": "SCO",
-      "institution": "CFA La Pau",
-      "municipality": "Barcelona",
-      "vacancies": 1.0,
-      "deadline": "fins el dijous 3/12/2026 a les 15.00 h",
-      "region": "Barcelona — Consorci d’Educació",
-      "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
-      "document_title": "MUNSEC_2627_063 — SCO – AN (Àmbit de la Comunicació)",
-      "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/MUNSEC_2627_63.pdf",
       "document_status": "sense canvis"
     },
     {
@@ -930,82 +972,71 @@
   "changes": {
     "added": [
       {
-        "identifier": "MUNSEC_2627_062 ( bis)",
-        "specialty": "605",
-        "institution": "Institut Anna Gironella de Mundet",
+        "identifier": "GENPRI_2627_074",
+        "specialty": "PRI",
+        "institution": "CFA Concepció Arenal (a la seu del Centre Penitenciari de Dones de Barcelona)",
         "municipality": "Barcelona",
         "vacancies": 1.0,
-        "deadline": "fins dijous 7/12/26 a les 14.00 h",
+        "deadline": "fins el 09/12/2026 a les 12.00 h",
         "region": "Barcelona — Consorci d’Educació",
         "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
-        "document_title": "MUNSEC_2627_062 ( bis) — 605-Instal·lacions i manteniment d’instal·lacions tèrmiques i de fluids",
-        "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/MUNSEC_2627_62_bis_.pdf",
+        "document_title": "GENPRI_2627_074 — PRI – Primària (desenvolupament de la tasca docent en un centre penitenciari)",
+        "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GENPRI_2627_74.pdf",
         "document_status": "nou"
       },
       {
-        "identifier": "GENSEC_2627_206",
-        "specialty": "627",
-        "institution": "Institut Mare de Déu de la Mercè",
+        "identifier": "612",
+        "specialty": "612",
+        "institution": null,
+        "municipality": null,
+        "vacancies": null,
+        "deadline": "7 de desembre de 2026",
+        "region": "Terres de l’Ebre",
+        "region_page_url": "https://educacio.gencat.cat/ca/departament/serveis-territorials/terres-ebre/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/",
+        "document_title": "Oferta de vacants o substitucions",
+        "document_url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/terres-ebre/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/TEB-SEC-dificil-cobertura-oferta-vacants.pdf",
+        "document_status": "actualitzat"
+      },
+      {
+        "identifier": "GENSEC_2627_209",
+        "specialty": "DIBUIX amb matemàtiques i robòtica",
+        "institution": "Institut Pedralbes",
         "municipality": "Barcelona",
         "vacancies": 1.0,
-        "deadline": "fins el 4/12/2026 a les 15:00 h",
+        "deadline": "fins dimecres 09/12/26 a les 07.00 h",
         "region": "Barcelona — Consorci d’Educació",
         "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
-        "document_title": "GENSEC_2627_206 — 627 – Sistemes i aplicacions informàtiques",
-        "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_206.pdf",
+        "document_title": "GENSEC_2627_209 — DIBUIX amb matemàtiques i robòtica",
+        "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_209.pdf",
         "document_status": "nou"
       },
       {
-        "identifier": "GENSEC_2627_207",
-        "specialty": "Docent de transport i manteniment de vehicles",
-        "institution": "Institut Mare de Déu de la Mercè",
+        "identifier": "GENSEC_2627_210",
+        "specialty": "SMA",
+        "institution": "CFA Palau de Mar",
         "municipality": "Barcelona",
         "vacancies": 1.0,
-        "deadline": "fins el 4/12/2026 a les 15:00 h",
+        "deadline": "fins dimarts 08/12/2026 a les 08:00 h",
         "region": "Barcelona — Consorci d’Educació",
         "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
-        "document_title": "GENSEC_2627_207 — Docent de transport i manteniment de vehicles",
-        "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_207.pdf",
+        "document_title": "GENSEC_2627_210 — SMA COMPETIC Àmbit de les matemàtiques, de la ciència i de la tecnologia.",
+        "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_210.pdf",
         "document_status": "nou"
-      },
+      }
+    ],
+    "removed": [
       {
-        "identifier": "GENSEC_2627_208",
+        "identifier": "MUNSEC_2627_063",
         "specialty": "SCO",
-        "institution": "CFA Barri Gòtic",
+        "institution": "CFA La Pau",
         "municipality": "Barcelona",
         "vacancies": 1.0,
-        "deadline": "fins el 07/12/2026 a les 11.00 h",
+        "deadline": "fins el dijous 3/12/2026 a les 15.00 h",
         "region": "Barcelona — Consorci d’Educació",
         "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
-        "document_title": "GENSEC_2627_208 — SCO – Àmbit de la comunicació",
-        "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_208.pdf",
-        "document_status": "nou"
-      },
-      {
-        "identifier": "MUNSEC_2627_022",
-        "specialty": "PQP",
-        "institution": "Institut Anna Gironella de Mundet",
-        "municipality": "Barcelona",
-        "vacancies": 1.0,
-        "deadline": "fins el dimarts 7/12/2026 a les 12.00 h",
-        "region": "Barcelona — Consorci d’Educació",
-        "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
-        "document_title": "MUNSEC_2627_022 — PQP - Mecanització i manteniment de màquines (611)",
-        "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/MUNSEC_2627_22.pdf",
-        "document_status": "nou"
-      },
-      {
-        "identifier": "GENSEC_2627_205",
-        "specialty": "507",
-        "institution": "Institut Poblenou",
-        "municipality": "Barcelona",
-        "vacancies": 1.0,
-        "deadline": "fins el 04/12/2026 a les 13.00h",
-        "region": "Barcelona — Consorci d’Educació",
-        "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
-        "document_title": "GENSEC_2627_205 — 507 – Informàtica",
-        "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_205.pdf",
-        "document_status": "nou"
+        "document_title": "MUNSEC_2627_063 — SCO – AN (Àmbit de la Comunicació)",
+        "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/MUNSEC_2627_63.pdf",
+        "document_status": "sense canvis"
       },
       {
         "identifier": "Especialitat:",
@@ -1019,22 +1050,8 @@
         "document_title": "Oferta de vacants o substitucions",
         "document_url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/terres-ebre/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/TEB-SEC-dificil-cobertura-oferta-vacants.pdf",
         "document_status": "actualitzat"
-      },
-      {
-        "identifier": "MUNSEC_2627_062",
-        "specialty": "605",
-        "institution": "Institut Anna Gironella de Mundet",
-        "municipality": "Barcelona",
-        "vacancies": 1.0,
-        "deadline": "fins dijous 07/12/26 a les 14.00 h",
-        "region": "Barcelona — Consorci d’Educació",
-        "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
-        "document_title": "MUNSEC_2627_062 — 605-Instal·lacions i manteniment d’instal·lacions tèrmiques i de fluids",
-        "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/MUNSEC_2627_62.pdf",
-        "document_status": "nou"
       }
     ],
-    "removed": [],
     "updated": []
   },
   "collection": {
@@ -1098,43 +1115,53 @@
         "page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
         "documents": [
           {
+            "title": "GENPRI_2627_074 — PRI – Primària (desenvolupament de la tasca docent en un centre penitenciari)",
+            "url": "https://www.edubcn.cat/rcs_gene/seleccio/GENPRI_2627_74.pdf",
+            "status": "nou"
+          },
+          {
+            "title": "GENSEC_2627_210 — SMA COMPETIC Àmbit de les matemàtiques, de la ciència i de la tecnologia.",
+            "url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_210.pdf",
+            "status": "nou"
+          },
+          {
+            "title": "GENSEC_2627_209 — DIBUIX amb matemàtiques i robòtica",
+            "url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_209.pdf",
+            "status": "nou"
+          },
+          {
             "title": "GENSEC_2627_208 — SCO – Àmbit de la comunicació",
             "url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_208.pdf",
-            "status": "nou"
+            "status": "sense canvis"
           },
           {
             "title": "MUNSEC_2627_022 — PQP - Mecanització i manteniment de màquines (611)",
             "url": "https://www.edubcn.cat/rcs_gene/seleccio/MUNSEC_2627_22.pdf",
-            "status": "nou"
+            "status": "sense canvis"
           },
           {
             "title": "MUNSEC_2627_062 ( bis) — 605-Instal·lacions i manteniment d’instal·lacions tèrmiques i de fluids",
             "url": "https://www.edubcn.cat/rcs_gene/seleccio/MUNSEC_2627_62_bis_.pdf",
-            "status": "nou"
+            "status": "sense canvis"
           },
           {
             "title": "MUNSEC_2627_062 — 605-Instal·lacions i manteniment d’instal·lacions tèrmiques i de fluids",
             "url": "https://www.edubcn.cat/rcs_gene/seleccio/MUNSEC_2627_62.pdf",
-            "status": "nou"
+            "status": "sense canvis"
           },
           {
             "title": "GENSEC_2627_206 — 627 – Sistemes i aplicacions informàtiques",
             "url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_206.pdf",
-            "status": "nou"
+            "status": "sense canvis"
           },
           {
             "title": "GENSEC_2627_207 — Docent de transport i manteniment de vehicles",
             "url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_207.pdf",
-            "status": "nou"
+            "status": "sense canvis"
           },
           {
             "title": "GENSEC_2627_205 — 507 – Informàtica",
             "url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_205.pdf",
-            "status": "nou"
-          },
-          {
-            "title": "MUNSEC_2627_063 — SCO – AN (Àmbit de la Comunicació)",
-            "url": "https://www.edubcn.cat/rcs_gene/seleccio/MUNSEC_2627_63.pdf",
             "status": "sense canvis"
           },
           {
