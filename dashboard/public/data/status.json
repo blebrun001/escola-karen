@@ -1,13 +1,17 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-06T21:46:59.906398+00:00",
+  "attempted_at": "2026-12-08T03:27:54.406646+00:00",
   "status": "partial",
   "last_successful_at": "2026-10-05T21:15:13.949228+00:00",
-  "actions_run_url": "https://github.com/blebrun001/escola-karen/actions/runs/47705972062",
+  "actions_run_url": "https://github.com/blebrun001/escola-karen/actions/runs/47978947790",
   "errors": [
     {
       "region": "Barcelonès",
       "message": "No s’ha detectat cap PDF d’ofertes a la pàgina."
+    },
+    {
+      "region": "Barcelona — Consorci d’Educació",
+      "message": "<urlopen error timed out>"
     },
     {
       "region": "Tarragona",
