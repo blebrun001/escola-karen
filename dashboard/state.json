@@ -1,39 +1,39 @@
 {
-  "last_run": "2026-12-08T03:27:54.406646+00:00",
+  "last_run": "2026-12-09T00:38:17.497383+00:00",
   "documents": {
     "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/tarragona/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/TAR-SEC-dificil-cobertura-oferta-vacants.pdf": {
       "sha256": "ec129bfa013fe0b41e02675695914531359603525b1c0589c6e1b010bebef357",
-      "last_seen": "2026-12-08T03:27:54.406646+00:00",
+      "last_seen": "2026-12-09T00:38:17.497383+00:00",
       "region": "Tarragona"
     },
     "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/PEN-SEC-dificil-cobertura-oferta-vacants.pdf": {
       "sha256": "5fb378d7ca0f4b42ccb5791a8352a1e6195d9fd0ab0bb4fd6a56e06f5ee3b9da",
-      "last_seen": "2026-12-08T03:27:54.406646+00:00",
+      "last_seen": "2026-12-09T00:38:17.497383+00:00",
       "region": "Penedès"
     },
     "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/baix-llobregat/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/PENDENTS_BLL-SEC-dificil-cobertura-oferta-vacants.pdf": {
       "sha256": "c2943408cf79673fe4892479b97c6d6bb6cc48b2aafc1b3edf3c3fe638efd0ac",
-      "last_seen": "2026-12-08T03:27:54.406646+00:00",
+      "last_seen": "2026-12-09T00:38:17.497383+00:00",
       "region": "Baix Llobregat"
     },
     "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/terres-ebre/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/TEB-SEC-dificil-cobertura-oferta-vacants.pdf": {
       "sha256": "1429b94cf7e826657438fece48568dc086f4ca4ce95673b47d7355607e3b3268",
-      "last_seen": "2026-12-08T03:27:54.406646+00:00",
+      "last_seen": "2026-12-09T00:38:17.497383+00:00",
       "region": "Terres de l’Ebre"
     },
     "https://www.edubcn.cat/rcs_gene/seleccio/MUNPRI_2627_1_Escola_Tres_Pins_PRI_LSC.pdf": {
       "sha256": "733fccdd18a92f4e69ef5494dcf215c3ed6844b13f9766f42f4cddfdb729a79b",
-      "last_seen": "2026-12-06T21:46:59.906398+00:00",
+      "last_seen": "2026-12-09T00:38:17.497383+00:00",
       "region": "Barcelona — Consorci d’Educació"
     },
     "https://www.edubcn.cat/rcs_gene/seleccio/GENPRI_2627_49.pdf": {
       "sha256": "9d16592633464f3752ea10c47675b3780573a34cb4a3ba5af6443156e58affd5",
-      "last_seen": "2026-12-06T21:46:59.906398+00:00",
+      "last_seen": "2026-12-09T00:38:17.497383+00:00",
       "region": "Barcelona — Consorci d’Educació"
     },
     "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/tarragona/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/TAR-SEC-dificil-cobertura-oferta-vacants-pe.pdf": {
       "sha256": "48f737a4959fc25fd0c68628bbf9d152323eb221a22c70a0ba18c476ee3e09f7",
-      "last_seen": "2026-12-08T03:27:54.406646+00:00",
+      "last_seen": "2026-12-09T00:38:17.497383+00:00",
       "region": "Tarragona"
     },
     "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/barcelones/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/Barcelones-SEC-dificil-cobertura-oferta-vacants_0210.pdf": {
@@ -43,67 +43,42 @@
     },
     "https://www.edubcn.cat/rcs_gene/seleccio/GENPRI_2627_65_CEE_LEXIA_EES_SUBS_SENCERA.pdf": {
       "sha256": "5556d3c3cccb835ca838908eca44e1dfeb10de067e78900b95053d9f9e587410",
-      "last_seen": "2026-12-06T21:46:59.906398+00:00",
+      "last_seen": "2026-12-09T00:38:17.497383+00:00",
       "region": "Barcelona — Consorci d’Educació"
     },
     "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_198_ISMB_CoordEmergPC.pdf": {
       "sha256": "c3ac18f6f7bf212eefcf0e2b2b7bf007d5e80be4f5568916a58a39d317fa0798",
-      "last_seen": "2026-12-06T21:46:59.906398+00:00",
+      "last_seen": "2026-12-09T00:38:17.497383+00:00",
       "region": "Barcelona — Consorci d’Educació"
     },
     "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_177_CEE_LEXIA_PSI_SUBS_RJ.pdf": {
       "sha256": "a01fbf04cfd4c22f6c4414bcea40dbef5f46bed087dce064798e3168ddd30625",
-      "last_seen": "2026-12-06T21:46:59.906398+00:00",
+      "last_seen": "2026-12-09T00:38:17.497383+00:00",
       "region": "Barcelona — Consorci d’Educació"
     },
     "https://www.edubcn.cat/rcs_gene/seleccio/MUNSEC_2627_058_EA_La_Industrial_721.pdf": {
       "sha256": "cbc33ddd2ccbb3877e4cea556bfa826d3446808709aa43c504860b23957a5d2b",
-      "last_seen": "2026-12-06T21:46:59.906398+00:00",
+      "last_seen": "2026-12-09T00:38:17.497383+00:00",
       "region": "Barcelona — Consorci d’Educació"
     },
     "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_201_Escola_del_Treball_606.pdf": {
       "sha256": "63b2eb7d163fad103c47ac9f739b2551735da89814e0ded6297f10291f5c99ef",
-      "last_seen": "2026-12-06T21:46:59.906398+00:00",
+      "last_seen": "2026-12-09T00:38:17.497383+00:00",
       "region": "Barcelona — Consorci d’Educació"
     },
     "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_73_convo.pdf": {
       "sha256": "74f9e71929cde0fdc399c8e7a23f0f7e3e21de146d4c3790226c17d7e2b5360e",
-      "last_seen": "2026-12-06T21:46:59.906398+00:00",
-      "region": "Barcelona — Consorci d’Educació"
-    },
-    "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_208.pdf": {
-      "sha256": "68a741c12855970194df6fbb4de47d8fc472e116cef07f9d7c183add50fbe18e",
-      "last_seen": "2026-12-06T21:46:59.906398+00:00",
-      "region": "Barcelona — Consorci d’Educació"
-    },
-    "https://www.edubcn.cat/rcs_gene/seleccio/MUNSEC_2627_22.pdf": {
-      "sha256": "d992a87943a2b9591977e63c249c6d127fe531b3fdf68e6b887e895b71b285c5",
-      "last_seen": "2026-12-06T21:46:59.906398+00:00",
-      "region": "Barcelona — Consorci d’Educació"
-    },
-    "https://www.edubcn.cat/rcs_gene/seleccio/MUNSEC_2627_62_bis_.pdf": {
-      "sha256": "63f18d164e38277c2045a9d3fd5b8ebc4beedcba4ca47abac636792caedb4ace",
-      "last_seen": "2026-12-06T21:46:59.906398+00:00",
-      "region": "Barcelona — Consorci d’Educació"
-    },
-    "https://www.edubcn.cat/rcs_gene/seleccio/MUNSEC_2627_62.pdf": {
-      "sha256": "e1f75e07365f83f0439f75d159614bb543cd30eec1ed6dee9b72d4594a114058",
-      "last_seen": "2026-12-06T21:46:59.906398+00:00",
+      "last_seen": "2026-12-09T00:38:17.497383+00:00",
       "region": "Barcelona — Consorci d’Educació"
     },
     "https://www.edubcn.cat/rcs_gene/seleccio/GENPRI_2627_74.pdf": {
       "sha256": "5848ced5372608136d02982a8d94df3907ad2b23091ade118521412759e4dc0c",
-      "last_seen": "2026-12-06T21:46:59.906398+00:00",
-      "region": "Barcelona — Consorci d’Educació"
-    },
-    "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_210.pdf": {
-      "sha256": "4a25fa0d46b5e0f09787644db21ee6996425e4859350c9681bc8b45c30fb5003",
-      "last_seen": "2026-12-06T21:46:59.906398+00:00",
+      "last_seen": "2026-12-09T00:38:17.497383+00:00",
       "region": "Barcelona — Consorci d’Educació"
     },
     "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_209.pdf": {
       "sha256": "ba3d045eeb455d44bbf48d76c02176d24956624fe5b882ca41f837ab2fb02791",
-      "last_seen": "2026-12-06T21:46:59.906398+00:00",
+      "last_seen": "2026-12-09T00:38:17.497383+00:00",
       "region": "Barcelona — Consorci d’Educació"
     }
   }
