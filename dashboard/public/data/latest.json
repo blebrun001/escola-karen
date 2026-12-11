@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T04:59:25.573069+00:00",
+  "generated_at": "2026-12-11T07:04:11.982971+00:00",
   "status": "partial",
   "last_successful_at": "2026-10-05T21:15:13.949228+00:00",
-  "actions_run_url": "https://github.com/blebrun001/escola-karen/actions/runs/48476049544",
+  "actions_run_url": "https://github.com/blebrun001/escola-karen/actions/runs/48733253666",
   "targets": [
     "CLA",
     "GE"
   ],
   "summary": {
-    "offers_count": 38,
-    "vacancies_total": 8.0,
+    "offers_count": 41,
+    "vacancies_total": 11.0,
     "active_regions": 4,
     "documents": {
-      "new": 0,
-      "updated": 1,
-      "unchanged": 12,
+      "new": 3,
+      "updated": 0,
+      "unchanged": 13,
       "error": 0,
-      "removed": 2
+      "removed": 0
     },
     "top_specialties": [
       {
@@ -106,7 +106,7 @@
         {
           "title": "Oferta de vacants o substitucions",
           "url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/PEN-SEC-dificil-cobertura-oferta-vacants.pdf",
-          "status": "actualitzat",
+          "status": "sense canvis",
           "note": "",
           "warning": ""
         }
@@ -203,24 +203,26 @@
     {
       "name": "Barcelona — Consorci d’Educació",
       "page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
-      "offers_count": 8,
-      "vacancies_total": 8.0,
+      "offers_count": 11,
+      "vacancies_total": 11.0,
       "top_specialties": [
+        {
+          "code": "PRIMÀRIA - PRI",
+          "count": 2
+        },
         {
           "code": "PRI",
           "count": 2
         },
         {
-          "code": "606",
-          "count": 1
-        },
-        {
-          "code": "721",
+          "code": "426",
           "count": 1
         }
       ],
       "specialties": {
+        "PRIMÀRIA - PRI": 2,
         "PRI": 2,
+        "426": 1,
         "606": 1,
         "721": 1,
         "Emergències i Protecció Civil": 1,
@@ -231,6 +233,27 @@
       "interesting_count": 0,
       "interesting_by_specialty": {},
       "documents": [
+        {
+          "title": "GENSEC_2627_211 — 426 - Contrabaix",
+          "url": "https://www.edubcn.cat/rcs_gene/seleccio/GESEC2627_211_IEA_Oriol_Martorell_426_Contrabaix.pdf",
+          "status": "nou",
+          "note": "",
+          "warning": ""
+        },
+        {
+          "title": "GENPRI_2627_075 — PRIMÀRIA - PRI",
+          "url": "https://www.edubcn.cat/rcs_gene/seleccio/GENPRI_2627_AulaHospitalVH_PRI_9_12.pdf",
+          "status": "nou",
+          "note": "",
+          "warning": ""
+        },
+        {
+          "title": "GENPRI_2627_076 — PRIMÀRIA - PRI",
+          "url": "https://www.edubcn.cat/rcs_gene/seleccio/GENPRI_2627_UTEAcompanyam_PRI_9_12.pdf",
+          "status": "nou",
+          "note": "",
+          "warning": ""
+        },
         {
           "title": "GENSEC_2627_073 — PRI",
           "url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_73_convo.pdf",
@@ -304,7 +327,7 @@
       "region_page_url": "https://educacio.gencat.cat/ca/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/",
       "document_title": "Oferta de vacants o substitucions",
       "document_url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/PEN-SEC-dificil-cobertura-oferta-vacants.pdf",
-      "document_status": "actualitzat"
+      "document_status": "sense canvis"
     },
     {
       "identifier": "19881782",
@@ -317,7 +340,7 @@
       "region_page_url": "https://educacio.gencat.cat/ca/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/",
       "document_title": "Oferta de vacants o substitucions",
       "document_url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/PEN-SEC-dificil-cobertura-oferta-vacants.pdf",
-      "document_status": "actualitzat"
+      "document_status": "sense canvis"
     },
     {
       "identifier": "19887448",
@@ -330,7 +353,7 @@
       "region_page_url": "https://educacio.gencat.cat/ca/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/",
       "document_title": "Oferta de vacants o substitucions",
       "document_url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/PEN-SEC-dificil-cobertura-oferta-vacants.pdf",
-      "document_status": "actualitzat"
+      "document_status": "sense canvis"
     },
     {
       "identifier": "19887567",
@@ -343,7 +366,7 @@
       "region_page_url": "https://educacio.gencat.cat/ca/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/",
       "document_title": "Oferta de vacants o substitucions",
       "document_url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/PEN-SEC-dificil-cobertura-oferta-vacants.pdf",
-      "document_status": "actualitzat"
+      "document_status": "sense canvis"
     },
     {
       "identifier": "19858264",
@@ -356,7 +379,7 @@
       "region_page_url": "https://educacio.gencat.cat/ca/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/",
       "document_title": "Oferta de vacants o substitucions",
       "document_url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/PEN-SEC-dificil-cobertura-oferta-vacants.pdf",
-      "document_status": "actualitzat"
+      "document_status": "sense canvis"
     },
     {
       "identifier": "19887586",
@@ -369,7 +392,7 @@
       "region_page_url": "https://educacio.gencat.cat/ca/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/",
       "document_title": "Oferta de vacants o substitucions",
       "document_url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/PEN-SEC-dificil-cobertura-oferta-vacants.pdf",
-      "document_status": "actualitzat"
+      "document_status": "sense canvis"
     },
     {
       "identifier": "19887458",
@@ -382,7 +405,7 @@
       "region_page_url": "https://educacio.gencat.cat/ca/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/",
       "document_title": "Oferta de vacants o substitucions",
       "document_url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/PEN-SEC-dificil-cobertura-oferta-vacants.pdf",
-      "document_status": "actualitzat"
+      "document_status": "sense canvis"
     },
     {
       "identifier": "19887462",
@@ -395,7 +418,7 @@
       "region_page_url": "https://educacio.gencat.cat/ca/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/",
       "document_title": "Oferta de vacants o substitucions",
       "document_url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/PEN-SEC-dificil-cobertura-oferta-vacants.pdf",
-      "document_status": "actualitzat"
+      "document_status": "sense canvis"
     },
     {
       "identifier": "19885765",
@@ -408,7 +431,7 @@
       "region_page_url": "https://educacio.gencat.cat/ca/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/",
       "document_title": "Oferta de vacants o substitucions",
       "document_url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/PEN-SEC-dificil-cobertura-oferta-vacants.pdf",
-      "document_status": "actualitzat"
+      "document_status": "sense canvis"
     },
     {
       "identifier": "19874947",
@@ -684,6 +707,45 @@
       "document_status": "sense canvis"
     },
     {
+      "identifier": "GENSEC_2627_211",
+      "specialty": "426",
+      "institution": "IEA ORIOL MARTORELL",
+      "municipality": "Barcelona",
+      "vacancies": 1.0,
+      "deadline": "fins al 14/12/2026 a les 10 h",
+      "region": "Barcelona — Consorci d’Educació",
+      "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
+      "document_title": "GENSEC_2627_211 — 426 - Contrabaix",
+      "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GESEC2627_211_IEA_Oriol_Martorell_426_Contrabaix.pdf",
+      "document_status": "nou"
+    },
+    {
+      "identifier": "GENPRI_2627_075",
+      "specialty": "PRIMÀRIA - PRI",
+      "institution": "Aula Hospitalària Hospital de la Vall d’Hebron",
+      "municipality": "Barcelona",
+      "vacancies": 1.0,
+      "deadline": "fins al 07/01/2027 a les 12 h",
+      "region": "Barcelona — Consorci d’Educació",
+      "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
+      "document_title": "GENPRI_2627_075 — PRIMÀRIA - PRI",
+      "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GENPRI_2627_AulaHospitalVH_PRI_9_12.pdf",
+      "document_status": "nou"
+    },
+    {
+      "identifier": "GENPRI_2627_076",
+      "specialty": "PRIMÀRIA - PRI",
+      "institution": "Unitat Terapèutic Educativa Acompanya'm",
+      "municipality": "Barcelona",
+      "vacancies": 1.0,
+      "deadline": "fins al 07/01/2027 a les 12 h",
+      "region": "Barcelona — Consorci d’Educació",
+      "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
+      "document_title": "GENPRI_2627_076 — PRIMÀRIA - PRI",
+      "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GENPRI_2627_UTEAcompanyam_PRI_9_12.pdf",
+      "document_status": "nou"
+    },
+    {
       "identifier": "GENSEC_2627_073",
       "specialty": "PRI",
       "institution": "Unitat Terapèutic Educativa Acompanya'm",
@@ -800,131 +862,52 @@
       "region_page_url": "https://educacio.gencat.cat/ca/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/",
       "document_title": "Oferta de vacants o substitucions",
       "document_url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/PEN-SEC-dificil-cobertura-oferta-vacants.pdf",
-      "document_status": "actualitzat"
+      "document_status": "sense canvis"
     }
   ],
   "changes": {
     "added": [
       {
-        "identifier": "19887448",
-        "specialty": "CN",
-        "institution": null,
-        "municipality": null,
-        "vacancies": null,
-        "deadline": null,
-        "region": "Penedès",
-        "region_page_url": "https://educacio.gencat.cat/ca/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/",
-        "document_title": "Oferta de vacants o substitucions",
-        "document_url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/PEN-SEC-dificil-cobertura-oferta-vacants.pdf",
-        "document_status": "actualitzat"
-      },
-      {
-        "identifier": "19887462",
-        "specialty": "609",
-        "institution": null,
-        "municipality": null,
-        "vacancies": null,
-        "deadline": null,
-        "region": "Penedès",
-        "region_page_url": "https://educacio.gencat.cat/ca/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/",
-        "document_title": "Oferta de vacants o substitucions",
-        "document_url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/PEN-SEC-dificil-cobertura-oferta-vacants.pdf",
-        "document_status": "actualitzat"
-      },
-      {
-        "identifier": "19887458",
-        "specialty": "615",
-        "institution": null,
-        "municipality": null,
-        "vacancies": null,
-        "deadline": null,
-        "region": "Penedès",
-        "region_page_url": "https://educacio.gencat.cat/ca/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/",
-        "document_title": "Oferta de vacants o substitucions",
-        "document_url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/PEN-SEC-dificil-cobertura-oferta-vacants.pdf",
-        "document_status": "actualitzat"
-      },
-      {
-        "identifier": "19887586",
-        "specialty": "TEC",
-        "institution": null,
-        "municipality": null,
-        "vacancies": null,
-        "deadline": null,
-        "region": "Penedès",
-        "region_page_url": "https://educacio.gencat.cat/ca/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/",
-        "document_title": "Oferta de vacants o substitucions",
-        "document_url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/PEN-SEC-dificil-cobertura-oferta-vacants.pdf",
-        "document_status": "actualitzat"
-      },
-      {
-        "identifier": "19887567",
-        "specialty": "LC",
-        "institution": null,
-        "municipality": null,
-        "vacancies": null,
-        "deadline": null,
-        "region": "Penedès",
-        "region_page_url": "https://educacio.gencat.cat/ca/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/",
-        "document_title": "Oferta de vacants o substitucions",
-        "document_url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/PEN-SEC-dificil-cobertura-oferta-vacants.pdf",
-        "document_status": "actualitzat"
-      }
-    ],
-    "removed": [
-      {
-        "identifier": "GENPRI_2627_074",
-        "specialty": "PRI",
-        "institution": "CFA Concepció Arenal (a la seu del Centre Penitenciari de Dones de Barcelona)",
+        "identifier": "GENPRI_2627_075",
+        "specialty": "PRIMÀRIA - PRI",
+        "institution": "Aula Hospitalària Hospital de la Vall d’Hebron",
         "municipality": "Barcelona",
         "vacancies": 1.0,
-        "deadline": "fins el 09/12/2026 a les 12.00 h",
+        "deadline": "fins al 07/01/2027 a les 12 h",
         "region": "Barcelona — Consorci d’Educació",
         "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
-        "document_title": "GENPRI_2627_074 — PRI – Primària (desenvolupament de la tasca docent en un centre penitenciari)",
-        "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GENPRI_2627_74.pdf",
-        "document_status": "sense canvis"
+        "document_title": "GENPRI_2627_075 — PRIMÀRIA - PRI",
+        "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GENPRI_2627_AulaHospitalVH_PRI_9_12.pdf",
+        "document_status": "nou"
       },
       {
-        "identifier": "19885295",
-        "specialty": "TEC",
-        "institution": null,
-        "municipality": null,
-        "vacancies": null,
-        "deadline": null,
-        "region": "Penedès",
-        "region_page_url": "https://educacio.gencat.cat/ca/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/",
-        "document_title": "Oferta de vacants o substitucions",
-        "document_url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/PEN-SEC-dificil-cobertura-oferta-vacants.pdf",
-        "document_status": "sense canvis"
-      },
-      {
-        "identifier": "GENSEC_2627_209",
-        "specialty": "DIBUIX amb matemàtiques i robòtica",
-        "institution": "Institut Pedralbes",
+        "identifier": "GENSEC_2627_211",
+        "specialty": "426",
+        "institution": "IEA ORIOL MARTORELL",
         "municipality": "Barcelona",
         "vacancies": 1.0,
-        "deadline": "fins dimecres 09/12/26 a les 07.00 h",
+        "deadline": "fins al 14/12/2026 a les 10 h",
         "region": "Barcelona — Consorci d’Educació",
         "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
-        "document_title": "GENSEC_2627_209 — DIBUIX amb matemàtiques i robòtica",
-        "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_209.pdf",
-        "document_status": "sense canvis"
+        "document_title": "GENSEC_2627_211 — 426 - Contrabaix",
+        "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GESEC2627_211_IEA_Oriol_Martorell_426_Contrabaix.pdf",
+        "document_status": "nou"
       },
       {
-        "identifier": "19862262",
-        "specialty": "627",
-        "institution": null,
-        "municipality": null,
-        "vacancies": null,
-        "deadline": null,
-        "region": "Penedès",
-        "region_page_url": "https://educacio.gencat.cat/ca/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/",
-        "document_title": "Oferta de vacants o substitucions",
-        "document_url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/PEN-SEC-dificil-cobertura-oferta-vacants.pdf",
-        "document_status": "sense canvis"
+        "identifier": "GENPRI_2627_076",
+        "specialty": "PRIMÀRIA - PRI",
+        "institution": "Unitat Terapèutic Educativa Acompanya'm",
+        "municipality": "Barcelona",
+        "vacancies": 1.0,
+        "deadline": "fins al 07/01/2027 a les 12 h",
+        "region": "Barcelona — Consorci d’Educació",
+        "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
+        "document_title": "GENPRI_2627_076 — PRIMÀRIA - PRI",
+        "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GENPRI_2627_UTEAcompanyam_PRI_9_12.pdf",
+        "document_status": "nou"
       }
     ],
+    "removed": [],
     "updated": []
   },
   "collection": {
@@ -952,7 +935,7 @@
           {
             "title": "Oferta de vacants o substitucions",
             "url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/penedes/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/PEN-SEC-dificil-cobertura-oferta-vacants.pdf",
-            "status": "actualitzat"
+            "status": "sense canvis"
           }
         ]
       },
@@ -987,6 +970,21 @@
         "name": "Barcelona — Consorci d’Educació",
         "page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
         "documents": [
+          {
+            "title": "GENSEC_2627_211 — 426 - Contrabaix",
+            "url": "https://www.edubcn.cat/rcs_gene/seleccio/GESEC2627_211_IEA_Oriol_Martorell_426_Contrabaix.pdf",
+            "status": "nou"
+          },
+          {
+            "title": "GENPRI_2627_075 — PRIMÀRIA - PRI",
+            "url": "https://www.edubcn.cat/rcs_gene/seleccio/GENPRI_2627_AulaHospitalVH_PRI_9_12.pdf",
+            "status": "nou"
+          },
+          {
+            "title": "GENPRI_2627_076 — PRIMÀRIA - PRI",
+            "url": "https://www.edubcn.cat/rcs_gene/seleccio/GENPRI_2627_UTEAcompanyam_PRI_9_12.pdf",
+            "status": "nou"
+          },
           {
             "title": "GENSEC_2627_073 — PRI",
             "url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_73_convo.pdf",
