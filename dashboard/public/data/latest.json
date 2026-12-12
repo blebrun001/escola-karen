@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T07:04:11.982971+00:00",
+  "generated_at": "2026-12-12T07:01:27.666225+00:00",
   "status": "partial",
   "last_successful_at": "2026-10-05T21:15:13.949228+00:00",
-  "actions_run_url": "https://github.com/blebrun001/escola-karen/actions/runs/48733253666",
+  "actions_run_url": "https://github.com/blebrun001/escola-karen/actions/runs/48944661987",
   "targets": [
     "CLA",
     "GE"
   ],
   "summary": {
     "offers_count": 41,
-    "vacancies_total": 11.0,
-    "active_regions": 4,
+    "vacancies_total": 12.0,
+    "active_regions": 3,
     "documents": {
-      "new": 3,
-      "updated": 0,
-      "unchanged": 13,
+      "new": 1,
+      "updated": 2,
+      "unchanged": 14,
       "error": 0,
       "removed": 0
     },
@@ -52,7 +52,7 @@
         {
           "title": "Oferta de vacants.",
           "url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/tarragona/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/TAR-SEC-dificil-cobertura-oferta-vacants.pdf",
-          "status": "sense canvis",
+          "status": "actualitzat",
           "note": "",
           "warning": "No s’ha pogut analitzar el format del PDF."
         },
@@ -175,36 +175,31 @@
     {
       "name": "Terres de l’Ebre",
       "page_url": "https://educacio.gencat.cat/ca/departament/serveis-territorials/terres-ebre/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/",
-      "offers_count": 1,
+      "offers_count": 0,
       "vacancies_total": null,
-      "top_specialties": [
-        {
-          "code": "612",
-          "count": 1
-        }
-      ],
-      "specialties": {
-        "612": 1
-      },
+      "top_specialties": [],
+      "specialties": {},
       "interesting_count": 0,
       "interesting_by_specialty": {},
       "documents": [
         {
           "title": "Oferta de vacants o substitucions",
           "url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/terres-ebre/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/TEB-SEC-dificil-cobertura-oferta-vacants.pdf",
-          "status": "sense canvis",
+          "status": "actualitzat",
           "note": "",
-          "warning": ""
+          "warning": "No s’ha pogut analitzar el format del PDF."
         }
       ],
-      "warnings": [],
+      "warnings": [
+        "No s’ha pogut analitzar el format del PDF."
+      ],
       "error": ""
     },
     {
       "name": "Barcelona — Consorci d’Educació",
       "page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
-      "offers_count": 11,
-      "vacancies_total": 11.0,
+      "offers_count": 12,
+      "vacancies_total": 12.0,
       "top_specialties": [
         {
           "code": "PRIMÀRIA - PRI",
@@ -215,13 +210,14 @@
           "count": 2
         },
         {
-          "code": "426",
+          "code": "DOCENT SECUNDÀRIA PSI",
           "count": 1
         }
       ],
       "specialties": {
         "PRIMÀRIA - PRI": 2,
         "PRI": 2,
+        "DOCENT SECUNDÀRIA PSI": 1,
         "426": 1,
         "606": 1,
         "721": 1,
@@ -234,23 +230,30 @@
       "interesting_by_specialty": {},
       "documents": [
         {
+          "title": "GENSEC_2627_212_AED — DOCENT SECUNDÀRIA PSI",
+          "url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_212_AED.pdf",
+          "status": "nou",
+          "note": "",
+          "warning": ""
+        },
+        {
           "title": "GENSEC_2627_211 — 426 - Contrabaix",
           "url": "https://www.edubcn.cat/rcs_gene/seleccio/GESEC2627_211_IEA_Oriol_Martorell_426_Contrabaix.pdf",
-          "status": "nou",
+          "status": "sense canvis",
           "note": "",
           "warning": ""
         },
         {
           "title": "GENPRI_2627_075 — PRIMÀRIA - PRI",
           "url": "https://www.edubcn.cat/rcs_gene/seleccio/GENPRI_2627_AulaHospitalVH_PRI_9_12.pdf",
-          "status": "nou",
+          "status": "sense canvis",
           "note": "",
           "warning": ""
         },
         {
           "title": "GENPRI_2627_076 — PRIMÀRIA - PRI",
           "url": "https://www.edubcn.cat/rcs_gene/seleccio/GENPRI_2627_UTEAcompanyam_PRI_9_12.pdf",
-          "status": "nou",
+          "status": "sense canvis",
           "note": "",
           "warning": ""
         },
@@ -694,17 +697,17 @@
       "document_status": "sense canvis"
     },
     {
-      "identifier": "612",
-      "specialty": "612",
-      "institution": null,
-      "municipality": null,
-      "vacancies": null,
-      "deadline": "7 de desembre de 2026",
-      "region": "Terres de l’Ebre",
-      "region_page_url": "https://educacio.gencat.cat/ca/departament/serveis-territorials/terres-ebre/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/",
-      "document_title": "Oferta de vacants o substitucions",
-      "document_url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/terres-ebre/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/TEB-SEC-dificil-cobertura-oferta-vacants.pdf",
-      "document_status": "sense canvis"
+      "identifier": "GENSEC_2627_212_AED",
+      "specialty": "DOCENT SECUNDÀRIA PSI",
+      "institution": "Institut Bosc de Montjuïc",
+      "municipality": "Barcelona",
+      "vacancies": 1.0,
+      "deadline": "fins al 15/12/2026 a les 13 h",
+      "region": "Barcelona — Consorci d’Educació",
+      "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
+      "document_title": "GENSEC_2627_212_AED — DOCENT SECUNDÀRIA PSI",
+      "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_212_AED.pdf",
+      "document_status": "nou"
     },
     {
       "identifier": "GENSEC_2627_211",
@@ -717,7 +720,7 @@
       "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
       "document_title": "GENSEC_2627_211 — 426 - Contrabaix",
       "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GESEC2627_211_IEA_Oriol_Martorell_426_Contrabaix.pdf",
-      "document_status": "nou"
+      "document_status": "sense canvis"
     },
     {
       "identifier": "GENPRI_2627_075",
@@ -730,7 +733,7 @@
       "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
       "document_title": "GENPRI_2627_075 — PRIMÀRIA - PRI",
       "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GENPRI_2627_AulaHospitalVH_PRI_9_12.pdf",
-      "document_status": "nou"
+      "document_status": "sense canvis"
     },
     {
       "identifier": "GENPRI_2627_076",
@@ -743,7 +746,7 @@
       "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
       "document_title": "GENPRI_2627_076 — PRIMÀRIA - PRI",
       "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GENPRI_2627_UTEAcompanyam_PRI_9_12.pdf",
-      "document_status": "nou"
+      "document_status": "sense canvis"
     },
     {
       "identifier": "GENSEC_2627_073",
@@ -868,46 +871,34 @@
   "changes": {
     "added": [
       {
-        "identifier": "GENPRI_2627_075",
-        "specialty": "PRIMÀRIA - PRI",
-        "institution": "Aula Hospitalària Hospital de la Vall d’Hebron",
+        "identifier": "GENSEC_2627_212_AED",
+        "specialty": "DOCENT SECUNDÀRIA PSI",
+        "institution": "Institut Bosc de Montjuïc",
         "municipality": "Barcelona",
         "vacancies": 1.0,
-        "deadline": "fins al 07/01/2027 a les 12 h",
+        "deadline": "fins al 15/12/2026 a les 13 h",
         "region": "Barcelona — Consorci d’Educació",
         "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
-        "document_title": "GENPRI_2627_075 — PRIMÀRIA - PRI",
-        "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GENPRI_2627_AulaHospitalVH_PRI_9_12.pdf",
-        "document_status": "nou"
-      },
-      {
-        "identifier": "GENSEC_2627_211",
-        "specialty": "426",
-        "institution": "IEA ORIOL MARTORELL",
-        "municipality": "Barcelona",
-        "vacancies": 1.0,
-        "deadline": "fins al 14/12/2026 a les 10 h",
-        "region": "Barcelona — Consorci d’Educació",
-        "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
-        "document_title": "GENSEC_2627_211 — 426 - Contrabaix",
-        "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GESEC2627_211_IEA_Oriol_Martorell_426_Contrabaix.pdf",
-        "document_status": "nou"
-      },
-      {
-        "identifier": "GENPRI_2627_076",
-        "specialty": "PRIMÀRIA - PRI",
-        "institution": "Unitat Terapèutic Educativa Acompanya'm",
-        "municipality": "Barcelona",
-        "vacancies": 1.0,
-        "deadline": "fins al 07/01/2027 a les 12 h",
-        "region": "Barcelona — Consorci d’Educació",
-        "region_page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
-        "document_title": "GENPRI_2627_076 — PRIMÀRIA - PRI",
-        "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GENPRI_2627_UTEAcompanyam_PRI_9_12.pdf",
+        "document_title": "GENSEC_2627_212_AED — DOCENT SECUNDÀRIA PSI",
+        "document_url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_212_AED.pdf",
         "document_status": "nou"
       }
     ],
-    "removed": [],
+    "removed": [
+      {
+        "identifier": "612",
+        "specialty": "612",
+        "institution": null,
+        "municipality": null,
+        "vacancies": null,
+        "deadline": "7 de desembre de 2026",
+        "region": "Terres de l’Ebre",
+        "region_page_url": "https://educacio.gencat.cat/ca/departament/serveis-territorials/terres-ebre/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/",
+        "document_title": "Oferta de vacants o substitucions",
+        "document_url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/terres-ebre/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/TEB-SEC-dificil-cobertura-oferta-vacants.pdf",
+        "document_status": "sense canvis"
+      }
+    ],
     "updated": []
   },
   "collection": {
@@ -919,7 +910,7 @@
           {
             "title": "Oferta de vacants.",
             "url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/tarragona/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/TAR-SEC-dificil-cobertura-oferta-vacants.pdf",
-            "status": "sense canvis"
+            "status": "actualitzat"
           },
           {
             "title": "Vacants i substitucions de professorat especialista",
@@ -962,7 +953,7 @@
           {
             "title": "Oferta de vacants o substitucions",
             "url": "https://educacio.gencat.cat/web/.content/home/departament/serveis-territorials/terres-ebre/personal-docent/nomenaments-telematics/dificil-cobertura/secundaria/TEB-SEC-dificil-cobertura-oferta-vacants.pdf",
-            "status": "sense canvis"
+            "status": "actualitzat"
           }
         ]
       },
@@ -971,19 +962,24 @@
         "page_url": "https://www.edubcn.cat/ca/professorat_i_pas/seleccio_rrhh/dificil_cobertura#!/cerca",
         "documents": [
           {
+            "title": "GENSEC_2627_212_AED — DOCENT SECUNDÀRIA PSI",
+            "url": "https://www.edubcn.cat/rcs_gene/seleccio/GENSEC_2627_212_AED.pdf",
+            "status": "nou"
+          },
+          {
             "title": "GENSEC_2627_211 — 426 - Contrabaix",
             "url": "https://www.edubcn.cat/rcs_gene/seleccio/GESEC2627_211_IEA_Oriol_Martorell_426_Contrabaix.pdf",
-            "status": "nou"
+            "status": "sense canvis"
           },
           {
             "title": "GENPRI_2627_075 — PRIMÀRIA - PRI",
             "url": "https://www.edubcn.cat/rcs_gene/seleccio/GENPRI_2627_AulaHospitalVH_PRI_9_12.pdf",
-            "status": "nou"
+            "status": "sense canvis"
           },
           {
             "title": "GENPRI_2627_076 — PRIMÀRIA - PRI",
             "url": "https://www.edubcn.cat/rcs_gene/seleccio/GENPRI_2627_UTEAcompanyam_PRI_9_12.pdf",
-            "status": "nou"
+            "status": "sense canvis"
           },
           {
             "title": "GENSEC_2627_073 — PRI",

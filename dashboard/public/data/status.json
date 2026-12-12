@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-11T07:04:11.982971+00:00",
+  "attempted_at": "2026-12-12T07:01:27.666225+00:00",
   "status": "partial",
   "last_successful_at": "2026-10-05T21:15:13.949228+00:00",
-  "actions_run_url": "https://github.com/blebrun001/escola-karen/actions/runs/48733253666",
+  "actions_run_url": "https://github.com/blebrun001/escola-karen/actions/runs/48944661987",
   "errors": [
     {
       "region": "Barcelonès",
@@ -15,6 +15,10 @@
     },
     {
       "region": "Tarragona",
+      "message": "No s’ha pogut analitzar el format del PDF."
+    },
+    {
+      "region": "Terres de l’Ebre",
       "message": "No s’ha pogut analitzar el format del PDF."
     }
   ]
