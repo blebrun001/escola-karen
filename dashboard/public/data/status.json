@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-19T18:17:51.377336+00:00",
+  "attempted_at": "2026-12-20T18:15:16.421119+00:00",
   "status": "partial",
   "last_successful_at": "2026-10-05T21:15:13.949228+00:00",
-  "actions_run_url": "https://github.com/blebrun001/escola-karen/actions/runs/50522464182",
+  "actions_run_url": "https://github.com/blebrun001/escola-karen/actions/runs/50661736786",
   "errors": [
     {
       "region": "Barcelonès",
