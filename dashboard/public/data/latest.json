@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T18:46:32.447450+00:00",
+  "generated_at": "2026-12-27T18:49:27.559077+00:00",
   "status": "partial",
   "last_successful_at": "2026-10-05T21:15:13.949228+00:00",
-  "actions_run_url": "https://github.com/blebrun001/escola-karen/actions/runs/51992059539",
+  "actions_run_url": "https://github.com/blebrun001/escola-karen/actions/runs/52154951095",
   "targets": [
     "CLA",
     "GE"
